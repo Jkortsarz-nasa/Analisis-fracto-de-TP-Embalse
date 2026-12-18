@@ -1,0 +1,149 @@
+transitorio,figura,lado,magnitud,t_s,valor
+Warmup,C-3,entrada,P_MPa_g,0,0.00
+Warmup,C-3,entrada,P_MPa_g,60,5.90
+Warmup,C-3,entrada,P_MPa_g,70,7.30
+Warmup,C-3,entrada,P_MPa_g,2696,7.30
+Warmup,C-3,entrada,P_MPa_g,4878,11.30
+Warmup,C-3,entrada,P_MPa_g,7000,11.30
+Warmup,C-3,entrada,T_C,0,27
+Warmup,C-3,entrada,T_C,60,27
+Warmup,C-3,entrada,T_C,2696,150
+Warmup,C-3,entrada,T_C,5053,260
+Warmup,C-3,entrada,T_C,7000,260
+Warmup,C-27,salida,P_MPa_g,0,0.00
+Warmup,C-27,salida,P_MPa_g,60,5.90
+Warmup,C-27,salida,P_MPa_g,2696,5.90
+Warmup,C-27,salida,P_MPa_g,5096,10.30
+Warmup,C-27,salida,P_MPa_g,7000,10.30
+Warmup,C-27,salida,T_C,0,27
+Warmup,C-27,salida,T_C,60,27
+Warmup,C-27,salida,T_C,2696,150
+Warmup,C-27,salida,T_C,5053,260
+Warmup,C-27,salida,T_C,7000,260
+Cooldown,C-4,entrada,P_MPa_g,0,11.30
+Cooldown,C-4,entrada,P_MPa_g,15,9.20
+Cooldown,C-4,entrada,P_MPa_g,750,9.20
+Cooldown,C-4,entrada,P_MPa_g,765,7.20
+Cooldown,C-4,entrada,P_MPa_g,2357,7.20
+Cooldown,C-4,entrada,P_MPa_g,2367,6.19
+Cooldown,C-4,entrada,P_MPa_g,3397,6.19
+Cooldown,C-4,entrada,P_MPa_g,3412,2.90
+Cooldown,C-4,entrada,P_MPa_g,4612,2.90
+Cooldown,C-4,entrada,P_MPa_g,4627,0.00
+Cooldown,C-4,entrada,P_MPa_g,7000,0.00
+Cooldown,C-4,entrada,T_C,0,260
+Cooldown,C-4,entrada,T_C,750,225
+Cooldown,C-4,entrada,T_C,2357,150
+Cooldown,C-4,entrada,T_C,2657,150
+Cooldown,C-4,entrada,T_C,2687,90
+Cooldown,C-4,entrada,T_C,3287,100
+Cooldown,C-4,entrada,T_C,3587,100
+Cooldown,C-4,entrada,T_C,3647,70
+Cooldown,C-4,entrada,T_C,4547,65
+Cooldown,C-4,entrada,T_C,4607,55
+Cooldown,C-4,entrada,T_C,5207,27
+Cooldown,C-4,entrada,T_C,7000,27
+Cooldown,C-28,salida,P_MPa_g,0,10.30
+Cooldown,C-28,salida,P_MPa_g,15,8.19
+Cooldown,C-28,salida,P_MPa_g,750,8.19
+Cooldown,C-28,salida,P_MPa_g,765,6.19
+Cooldown,C-28,salida,P_MPa_g,3397,6.19
+Cooldown,C-28,salida,P_MPa_g,3412,2.90
+Cooldown,C-28,salida,P_MPa_g,4612,2.90
+Cooldown,C-28,salida,P_MPa_g,4627,0.00
+Cooldown,C-28,salida,P_MPa_g,7000,0.00
+Cooldown,C-28,salida,T_C,0,260
+Cooldown,C-28,salida,T_C,750,225
+Cooldown,C-28,salida,T_C,2357,150
+Cooldown,C-28,salida,T_C,2657,150
+Cooldown,C-28,salida,T_C,2837,177
+Cooldown,C-28,salida,T_C,3017,177
+Cooldown,C-28,salida,T_C,3097,164
+Cooldown,C-28,salida,T_C,3397,150
+Cooldown,C-28,salida,T_C,5797,38
+Cooldown,C-28,salida,T_C,5857,27
+Cooldown,C-28,salida,T_C,7000,27
+Startup,C-5,entrada,P_MPa_g,0,11.30
+Startup,C-5,entrada,P_MPa_g,180,11.60
+Startup,C-5,entrada,P_MPa_g,240,11.60
+Startup,C-5,entrada,P_MPa_g,270,11.30
+Startup,C-5,entrada,P_MPa_g,400,11.30
+Startup,C-5,entrada,T_C,0,260
+Startup,C-5,entrada,T_C,10,260
+Startup,C-5,entrada,T_C,90,269
+Startup,C-5,entrada,T_C,400,269
+Startup,C-29,salida,P_MPa_g,0,10.30
+Startup,C-29,salida,P_MPa_g,180,10.60
+Startup,C-29,salida,P_MPa_g,240,10.60
+Startup,C-29,salida,P_MPa_g,270,10.30
+Startup,C-29,salida,P_MPa_g,400,10.30
+Startup,C-29,salida,T_C,0,260
+Startup,C-29,salida,T_C,10,260
+Startup,C-29,salida,T_C,90,313
+Startup,C-29,salida,T_C,400,313
+Shutdown,C-6,entrada,P_MPa_g,0,11.30
+Shutdown,C-6,entrada,P_MPa_g,240,5.93
+Shutdown,C-6,entrada,P_MPa_g,3168,11.30
+Shutdown,C-6,entrada,P_MPa_g,4000,11.30
+Shutdown,C-6,entrada,T_C,0,269
+Shutdown,C-6,entrada,T_C,60,260
+Shutdown,C-6,entrada,T_C,4000,260
+Shutdown,C-30,salida,P_MPa_g,0,10.30
+Shutdown,C-30,salida,P_MPa_g,240,5.04
+Shutdown,C-30,salida,P_MPa_g,3111,10.30
+Shutdown,C-30,salida,P_MPa_g,4000,10.30
+Shutdown,C-30,salida,T_C,0,313
+Shutdown,C-30,salida,T_C,60,260
+Shutdown,C-30,salida,T_C,4000,260
+Power Manoeuvring,C-7,entrada,P_MPa_g,0,11.30
+Power Manoeuvring,C-7,entrada,P_MPa_g,120,9.38
+Power Manoeuvring,C-7,entrada,P_MPa_g,1168,11.30
+Power Manoeuvring,C-7,entrada,P_MPa_g,1768,11.30
+Power Manoeuvring,C-7,entrada,P_MPa_g,1828,11.60
+Power Manoeuvring,C-7,entrada,P_MPa_g,1888,11.60
+Power Manoeuvring,C-7,entrada,P_MPa_g,1918,11.30
+Power Manoeuvring,C-7,entrada,P_MPa_g,2500,11.30
+Power Manoeuvring,C-7,entrada,T_C,0,269
+Power Manoeuvring,C-7,entrada,T_C,25,263
+Power Manoeuvring,C-7,entrada,T_C,1768,263
+Power Manoeuvring,C-7,entrada,T_C,1793,269
+Power Manoeuvring,C-7,entrada,T_C,2500,269
+Power Manoeuvring,C-31,salida,P_MPa_g,0,10.30
+Power Manoeuvring,C-31,salida,P_MPa_g,120,8.48
+Power Manoeuvring,C-31,salida,P_MPa_g,1111,10.30
+Power Manoeuvring,C-31,salida,P_MPa_g,1768,10.30
+Power Manoeuvring,C-31,salida,P_MPa_g,1828,10.60
+Power Manoeuvring,C-31,salida,P_MPa_g,1888,10.60
+Power Manoeuvring,C-31,salida,P_MPa_g,1918,10.30
+Power Manoeuvring,C-31,salida,P_MPa_g,2500,10.30
+Power Manoeuvring,C-31,salida,T_C,0,313
+Power Manoeuvring,C-31,salida,T_C,25,296
+Power Manoeuvring,C-31,salida,T_C,1768,296
+Power Manoeuvring,C-31,salida,T_C,1793,313
+Power Manoeuvring,C-31,salida,T_C,2500,313
+Refuelling,C-8,entrada,P_MPa_g,0,11.30
+Refuelling,C-8,entrada,P_MPa_g,120,9.38
+Refuelling,C-8,entrada,P_MPa_g,1168,11.30
+Refuelling,C-8,entrada,P_MPa_g,1768,11.30
+Refuelling,C-8,entrada,P_MPa_g,1828,11.60
+Refuelling,C-8,entrada,P_MPa_g,1888,11.60
+Refuelling,C-8,entrada,P_MPa_g,1918,11.30
+Refuelling,C-8,entrada,P_MPa_g,2500,11.30
+Refuelling,C-8,entrada,T_C,0,269
+Refuelling,C-8,entrada,T_C,206,184
+Refuelling,C-8,entrada,T_C,1768,184
+Refuelling,C-8,entrada,T_C,1974,269
+Refuelling,C-8,entrada,T_C,2500,269
+Refuelling,C-32,salida,P_MPa_g,0,10.30
+Refuelling,C-32,salida,P_MPa_g,120,8.48
+Refuelling,C-32,salida,P_MPa_g,1111,10.30
+Refuelling,C-32,salida,P_MPa_g,1768,10.30
+Refuelling,C-32,salida,P_MPa_g,1828,10.60
+Refuelling,C-32,salida,P_MPa_g,1888,10.60
+Refuelling,C-32,salida,P_MPa_g,1918,10.30
+Refuelling,C-32,salida,P_MPa_g,2500,10.30
+Refuelling,C-32,salida,T_C,0,313
+Refuelling,C-32,salida,T_C,206,230
+Refuelling,C-32,salida,T_C,1768,230
+Refuelling,C-32,salida,T_C,1974,313
+Refuelling,C-32,salida,T_C,2500,313

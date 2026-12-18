@@ -1,0 +1,4 @@
+Channel,Indic.,Component,Root radius [mm],cara_A,BM_entrada_mm,U_informe
+O11,3,Axial,0.015,Inlet,2341,0.49
+P17,3,Axial,0.015,Outlet,8514,0.58
+P17,8,Axial,0.015,Outlet,8514,0.45

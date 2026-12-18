@@ -1,0 +1,16 @@
+Service Level,Loading Condition,n_42254_105000,perfil_max,perfil_min
+A,Warmup/Cooldown,38,B-2,fijo
+A,Startup/Shutdown,299,B-1,B-2
+A,Power Manoeuvering,2988,B-1,B-1
+A,Refuelling,30,B-1,B-1
+B,Reactor Trip from 100% Full Power,60,B-4,B-1
+B,Reactor Stepback,149,B-4,B-1
+B,Loss of Offsite Load / Turbine Trip,149,B-3,B-1
+B,Loss of Class IV Power,15,B-4,B-1
+B,Fuelling Machine (F/M) D2O System Failure,3,B-4,fijo
+B,Reactor Overpower / Loss of Regulation,60,B-4,B-1
+B,Loss of Feedwater Supply from 100% Full Power,30,B-4,B-1
+B,"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",3,B-5,fijo
+B,Rapid Cooldown,5,B-4,fijo
+B,"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",3,B-5,fijo
+B,Loss of Pressure and Inventory Control – LRVs Fail Open,3,B-4,B-1

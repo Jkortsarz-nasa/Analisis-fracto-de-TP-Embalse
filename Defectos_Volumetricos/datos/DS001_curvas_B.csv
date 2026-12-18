@@ -1,0 +1,572 @@
+transitorio,figura,lado,magnitud,t_s,valor
+Loss of Offsite Load / Turbine Trip,C-9,entrada,P_MPa_g,0.0,11.3
+Loss of Offsite Load / Turbine Trip,C-9,entrada,P_MPa_g,10.0,12.1
+Loss of Offsite Load / Turbine Trip,C-9,entrada,P_MPa_g,20.0,8.9
+Loss of Offsite Load / Turbine Trip,C-9,entrada,P_MPa_g,1330.0,11.3
+Loss of Offsite Load / Turbine Trip,C-9,entrada,P_MPa_g,1858.0,11.3
+Loss of Offsite Load / Turbine Trip,C-9,entrada,P_MPa_g,2038.0,11.6
+Loss of Offsite Load / Turbine Trip,C-9,entrada,P_MPa_g,2098.0,11.6
+Loss of Offsite Load / Turbine Trip,C-9,entrada,P_MPa_g,2128.0,11.3
+Loss of Offsite Load / Turbine Trip,C-9,entrada,P_MPa_g,2400.0,11.3
+Loss of Offsite Load / Turbine Trip,C-9,entrada,T_C,0.0,269.0
+Loss of Offsite Load / Turbine Trip,C-9,entrada,T_C,10.0,275.0
+Loss of Offsite Load / Turbine Trip,C-9,entrada,T_C,20.0,275.0
+Loss of Offsite Load / Turbine Trip,C-9,entrada,T_C,35.0,260.0
+Loss of Offsite Load / Turbine Trip,C-9,entrada,T_C,1858.0,260.0
+Loss of Offsite Load / Turbine Trip,C-9,entrada,T_C,1938.0,269.0
+Loss of Offsite Load / Turbine Trip,C-9,entrada,T_C,2400.0,269.0
+Loss of Offsite Load / Turbine Trip,C-33,salida,P_MPa_g,0.0,10.3
+Loss of Offsite Load / Turbine Trip,C-33,salida,P_MPa_g,10.0,11.3
+Loss of Offsite Load / Turbine Trip,C-33,salida,P_MPa_g,20.0,7.99
+Loss of Offsite Load / Turbine Trip,C-33,salida,P_MPa_g,1220.0,10.3
+Loss of Offsite Load / Turbine Trip,C-33,salida,P_MPa_g,1858.0,10.3
+Loss of Offsite Load / Turbine Trip,C-33,salida,P_MPa_g,2038.0,10.6
+Loss of Offsite Load / Turbine Trip,C-33,salida,P_MPa_g,2098.0,10.6
+Loss of Offsite Load / Turbine Trip,C-33,salida,P_MPa_g,2128.0,10.3
+Loss of Offsite Load / Turbine Trip,C-33,salida,P_MPa_g,2400.0,10.3
+Loss of Offsite Load / Turbine Trip,C-33,salida,T_C,0.0,313.0
+Loss of Offsite Load / Turbine Trip,C-33,salida,T_C,10.0,318.0
+Loss of Offsite Load / Turbine Trip,C-33,salida,T_C,20.0,318.0
+Loss of Offsite Load / Turbine Trip,C-33,salida,T_C,26.0,295.0
+Loss of Offsite Load / Turbine Trip,C-33,salida,T_C,50.0,260.0
+Loss of Offsite Load / Turbine Trip,C-33,salida,T_C,1858.0,260.0
+Loss of Offsite Load / Turbine Trip,C-33,salida,T_C,1938.0,313.0
+Loss of Offsite Load / Turbine Trip,C-33,salida,T_C,2400.0,313.0
+Reactor Stepback,C-10,entrada,P_MPa_g,0.0,11.3
+Reactor Stepback,C-10,entrada,P_MPa_g,20.0,7.93
+Reactor Stepback,C-10,entrada,P_MPa_g,1857.0,11.3
+Reactor Stepback,C-10,entrada,P_MPa_g,2400.0,11.3
+Reactor Stepback,C-10,entrada,P_MPa_g,2580.0,11.6
+Reactor Stepback,C-10,entrada,P_MPa_g,2640.0,11.6
+Reactor Stepback,C-10,entrada,P_MPa_g,2670.0,11.3
+Reactor Stepback,C-10,entrada,P_MPa_g,3600.0,11.3
+Reactor Stepback,C-10,entrada,T_C,0.0,269.0
+Reactor Stepback,C-10,entrada,T_C,20.0,254.0
+Reactor Stepback,C-10,entrada,T_C,2400.0,254.0
+Reactor Stepback,C-10,entrada,T_C,2420.0,269.0
+Reactor Stepback,C-10,entrada,T_C,3600.0,269.0
+Reactor Stepback,C-34,salida,P_MPa_g,0.0,10.3
+Reactor Stepback,C-34,salida,P_MPa_g,5.0,6.86
+Reactor Stepback,C-34,salida,P_MPa_g,1879.0,10.3
+Reactor Stepback,C-34,salida,P_MPa_g,2400.0,10.3
+Reactor Stepback,C-34,salida,P_MPa_g,2580.0,10.6
+Reactor Stepback,C-34,salida,P_MPa_g,2640.0,10.6
+Reactor Stepback,C-34,salida,P_MPa_g,2670.0,10.3
+Reactor Stepback,C-34,salida,P_MPa_g,3600.0,10.3
+Reactor Stepback,C-34,salida,T_C,0.0,313.0
+Reactor Stepback,C-34,salida,T_C,5.0,282.0
+Reactor Stepback,C-34,salida,T_C,2400.0,282.0
+Reactor Stepback,C-34,salida,T_C,2420.0,313.0
+Reactor Stepback,C-34,salida,T_C,3600.0,313.0
+Reactor Trip from 100% Full Power,C-11,entrada,P_MPa_g,0.0,11.3
+Reactor Trip from 100% Full Power,C-11,entrada,P_MPa_g,10.0,7.66
+Reactor Trip from 100% Full Power,C-11,entrada,P_MPa_g,12.0,9.2
+Reactor Trip from 100% Full Power,C-11,entrada,P_MPa_g,57.0,7.66
+Reactor Trip from 100% Full Power,C-11,entrada,P_MPa_g,2044.0,11.3
+Reactor Trip from 100% Full Power,C-11,entrada,P_MPa_g,2400.0,11.3
+Reactor Trip from 100% Full Power,C-11,entrada,P_MPa_g,2580.0,11.6
+Reactor Trip from 100% Full Power,C-11,entrada,P_MPa_g,2640.0,11.6
+Reactor Trip from 100% Full Power,C-11,entrada,P_MPa_g,2670.0,11.3
+Reactor Trip from 100% Full Power,C-11,entrada,P_MPa_g,3600.0,11.3
+Reactor Trip from 100% Full Power,C-11,entrada,T_C,0.0,269.0
+Reactor Trip from 100% Full Power,C-11,entrada,T_C,30.0,241.0
+Reactor Trip from 100% Full Power,C-11,entrada,T_C,80.0,241.0
+Reactor Trip from 100% Full Power,C-11,entrada,T_C,100.0,260.0
+Reactor Trip from 100% Full Power,C-11,entrada,T_C,2400.0,260.0
+Reactor Trip from 100% Full Power,C-11,entrada,T_C,2480.0,269.0
+Reactor Trip from 100% Full Power,C-11,entrada,T_C,3600.0,269.0
+Reactor Trip from 100% Full Power,C-35,salida,P_MPa_g,0.0,10.3
+Reactor Trip from 100% Full Power,C-35,salida,P_MPa_g,10.0,6.99
+Reactor Trip from 100% Full Power,C-35,salida,P_MPa_g,12.0,8.19
+Reactor Trip from 100% Full Power,C-35,salida,P_MPa_g,57.0,6.99
+Reactor Trip from 100% Full Power,C-35,salida,P_MPa_g,1862.0,10.3
+Reactor Trip from 100% Full Power,C-35,salida,P_MPa_g,2400.0,10.3
+Reactor Trip from 100% Full Power,C-35,salida,P_MPa_g,2580.0,10.6
+Reactor Trip from 100% Full Power,C-35,salida,P_MPa_g,2640.0,10.6
+Reactor Trip from 100% Full Power,C-35,salida,P_MPa_g,2670.0,10.3
+Reactor Trip from 100% Full Power,C-35,salida,P_MPa_g,3600.0,10.3
+Reactor Trip from 100% Full Power,C-35,salida,T_C,0.0,313.0
+Reactor Trip from 100% Full Power,C-35,salida,T_C,35.0,243.3
+Reactor Trip from 100% Full Power,C-35,salida,T_C,80.0,243.3
+Reactor Trip from 100% Full Power,C-35,salida,T_C,100.0,260.0
+Reactor Trip from 100% Full Power,C-35,salida,T_C,2400.0,260.0
+Reactor Trip from 100% Full Power,C-35,salida,T_C,2480.0,313.0
+Reactor Trip from 100% Full Power,C-35,salida,T_C,3600.0,313.0
+Loss of Class IV Power,C-12,entrada,P_MPa_g,0.0,11.3
+Loss of Class IV Power,C-12,entrada,P_MPa_g,3.0,12.7
+Loss of Class IV Power,C-12,entrada,P_MPa_g,7.0,12.7
+Loss of Class IV Power,C-12,entrada,P_MPa_g,42.0,4.73
+Loss of Class IV Power,C-12,entrada,P_MPa_g,48.0,8.0
+Loss of Class IV Power,C-12,entrada,P_MPa_g,677.0,8.0
+Loss of Class IV Power,C-12,entrada,P_MPa_g,2447.0,11.3
+Loss of Class IV Power,C-12,entrada,P_MPa_g,3077.0,11.3
+Loss of Class IV Power,C-12,entrada,P_MPa_g,3257.0,11.6
+Loss of Class IV Power,C-12,entrada,P_MPa_g,3317.0,11.6
+Loss of Class IV Power,C-12,entrada,P_MPa_g,3347.0,11.3
+Loss of Class IV Power,C-12,entrada,P_MPa_g,3600.0,11.3
+Loss of Class IV Power,C-12,entrada,T_C,0.0,269.0
+Loss of Class IV Power,C-12,entrada,T_C,2.0,269.0
+Loss of Class IV Power,C-12,entrada,T_C,5.0,275.0
+Loss of Class IV Power,C-12,entrada,T_C,42.0,245.0
+Loss of Class IV Power,C-12,entrada,T_C,677.0,245.0
+Loss of Class IV Power,C-12,entrada,T_C,998.0,260.0
+Loss of Class IV Power,C-12,entrada,T_C,3077.0,260.0
+Loss of Class IV Power,C-12,entrada,T_C,3157.0,269.0
+Loss of Class IV Power,C-12,entrada,T_C,3600.0,269.0
+Loss of Class IV Power,C-36,salida,P_MPa_g,0.0,10.3
+Loss of Class IV Power,C-36,salida,P_MPa_g,3.0,11.8
+Loss of Class IV Power,C-36,salida,P_MPa_g,7.0,11.8
+Loss of Class IV Power,C-36,salida,P_MPa_g,34.0,4.73
+Loss of Class IV Power,C-36,salida,P_MPa_g,42.0,4.73
+Loss of Class IV Power,C-36,salida,P_MPa_g,48.0,7.9
+Loss of Class IV Power,C-36,salida,P_MPa_g,677.0,7.9
+Loss of Class IV Power,C-36,salida,P_MPa_g,1926.0,10.3
+Loss of Class IV Power,C-36,salida,P_MPa_g,3077.0,10.3
+Loss of Class IV Power,C-36,salida,P_MPa_g,3257.0,10.6
+Loss of Class IV Power,C-36,salida,P_MPa_g,3317.0,10.6
+Loss of Class IV Power,C-36,salida,P_MPa_g,3347.0,10.3
+Loss of Class IV Power,C-36,salida,P_MPa_g,3600.0,10.3
+Loss of Class IV Power,C-36,salida,T_C,0.0,313.0
+Loss of Class IV Power,C-36,salida,T_C,3.0,323.0
+Loss of Class IV Power,C-36,salida,T_C,7.0,323.0
+Loss of Class IV Power,C-36,salida,T_C,17.0,309.0
+Loss of Class IV Power,C-36,salida,T_C,37.0,309.0
+Loss of Class IV Power,C-36,salida,T_C,62.0,271.0
+Loss of Class IV Power,C-36,salida,T_C,212.0,260.0
+Loss of Class IV Power,C-36,salida,T_C,3077.0,260.0
+Loss of Class IV Power,C-36,salida,T_C,3157.0,313.0
+Loss of Class IV Power,C-36,salida,T_C,3600.0,313.0
+Reactor Overpower / Loss of Regulation,C-13,entrada,P_MPa_g,0.0,11.3
+Reactor Overpower / Loss of Regulation,C-13,entrada,P_MPa_g,2.0,12.7
+Reactor Overpower / Loss of Regulation,C-13,entrada,P_MPa_g,12.0,5.93
+Reactor Overpower / Loss of Regulation,C-13,entrada,P_MPa_g,15.0,7.2
+Reactor Overpower / Loss of Regulation,C-13,entrada,P_MPa_g,2251.0,11.3
+Reactor Overpower / Loss of Regulation,C-13,entrada,P_MPa_g,2850.0,11.3
+Reactor Overpower / Loss of Regulation,C-13,entrada,P_MPa_g,3030.0,11.6
+Reactor Overpower / Loss of Regulation,C-13,entrada,P_MPa_g,3090.0,11.6
+Reactor Overpower / Loss of Regulation,C-13,entrada,P_MPa_g,3120.0,11.3
+Reactor Overpower / Loss of Regulation,C-13,entrada,P_MPa_g,3600.0,11.3
+Reactor Overpower / Loss of Regulation,C-13,entrada,T_C,0.0,269.0
+Reactor Overpower / Loss of Regulation,C-13,entrada,T_C,5.0,275.0
+Reactor Overpower / Loss of Regulation,C-13,entrada,T_C,30.0,235.0
+Reactor Overpower / Loss of Regulation,C-13,entrada,T_C,1230.0,235.0
+Reactor Overpower / Loss of Regulation,C-13,entrada,T_C,1250.0,260.0
+Reactor Overpower / Loss of Regulation,C-13,entrada,T_C,2850.0,260.0
+Reactor Overpower / Loss of Regulation,C-13,entrada,T_C,2930.0,269.0
+Reactor Overpower / Loss of Regulation,C-13,entrada,T_C,3600.0,269.0
+Reactor Overpower / Loss of Regulation,C-37,salida,P_MPa_g,0.0,10.3
+Reactor Overpower / Loss of Regulation,C-37,salida,P_MPa_g,2.0,11.8
+Reactor Overpower / Loss of Regulation,C-37,salida,P_MPa_g,13.0,5.04
+Reactor Overpower / Loss of Regulation,C-37,salida,P_MPa_g,15.0,6.19
+Reactor Overpower / Loss of Regulation,C-37,salida,P_MPa_g,2196.0,10.3
+Reactor Overpower / Loss of Regulation,C-37,salida,P_MPa_g,2850.0,10.3
+Reactor Overpower / Loss of Regulation,C-37,salida,P_MPa_g,3030.0,10.6
+Reactor Overpower / Loss of Regulation,C-37,salida,P_MPa_g,3090.0,10.6
+Reactor Overpower / Loss of Regulation,C-37,salida,P_MPa_g,3120.0,10.3
+Reactor Overpower / Loss of Regulation,C-37,salida,P_MPa_g,3600.0,10.3
+Reactor Overpower / Loss of Regulation,C-37,salida,T_C,0.0,313.0
+Reactor Overpower / Loss of Regulation,C-37,salida,T_C,2.0,323.0
+Reactor Overpower / Loss of Regulation,C-37,salida,T_C,27.0,246.0
+Reactor Overpower / Loss of Regulation,C-37,salida,T_C,37.0,260.0
+Reactor Overpower / Loss of Regulation,C-37,salida,T_C,2850.0,260.0
+Reactor Overpower / Loss of Regulation,C-37,salida,T_C,2930.0,313.0
+Reactor Overpower / Loss of Regulation,C-37,salida,T_C,3600.0,313.0
+Loss of Feedwater Supply from 100% Full Power,C-14,entrada,P_MPa_g,0.0,11.3
+Loss of Feedwater Supply from 100% Full Power,C-14,entrada,P_MPa_g,8.0,12.4
+Loss of Feedwater Supply from 100% Full Power,C-14,entrada,P_MPa_g,24.0,12.4
+Loss of Feedwater Supply from 100% Full Power,C-14,entrada,P_MPa_g,34.0,8.35
+Loss of Feedwater Supply from 100% Full Power,C-14,entrada,P_MPa_g,1643.0,11.3
+Loss of Feedwater Supply from 100% Full Power,C-14,entrada,P_MPa_g,2147.0,11.3
+Loss of Feedwater Supply from 100% Full Power,C-14,entrada,P_MPa_g,2327.0,11.6
+Loss of Feedwater Supply from 100% Full Power,C-14,entrada,P_MPa_g,2387.0,11.6
+Loss of Feedwater Supply from 100% Full Power,C-14,entrada,P_MPa_g,2417.0,11.3
+Loss of Feedwater Supply from 100% Full Power,C-14,entrada,P_MPa_g,2700.0,11.3
+Loss of Feedwater Supply from 100% Full Power,C-14,entrada,T_C,0.0,269.0
+Loss of Feedwater Supply from 100% Full Power,C-14,entrada,T_C,8.0,283.0
+Loss of Feedwater Supply from 100% Full Power,C-14,entrada,T_C,32.0,283.0
+Loss of Feedwater Supply from 100% Full Power,C-14,entrada,T_C,50.0,260.0
+Loss of Feedwater Supply from 100% Full Power,C-14,entrada,T_C,2147.0,260.0
+Loss of Feedwater Supply from 100% Full Power,C-14,entrada,T_C,2227.0,269.0
+Loss of Feedwater Supply from 100% Full Power,C-14,entrada,T_C,2700.0,269.0
+Loss of Feedwater Supply from 100% Full Power,C-38,salida,P_MPa_g,0.0,10.3
+Loss of Feedwater Supply from 100% Full Power,C-38,salida,P_MPa_g,8.0,11.4
+Loss of Feedwater Supply from 100% Full Power,C-38,salida,P_MPa_g,24.0,11.4
+Loss of Feedwater Supply from 100% Full Power,C-38,salida,P_MPa_g,34.0,7.29
+Loss of Feedwater Supply from 100% Full Power,C-38,salida,P_MPa_g,1676.0,10.3
+Loss of Feedwater Supply from 100% Full Power,C-38,salida,P_MPa_g,2147.0,10.3
+Loss of Feedwater Supply from 100% Full Power,C-38,salida,P_MPa_g,2327.0,10.6
+Loss of Feedwater Supply from 100% Full Power,C-38,salida,P_MPa_g,2387.0,10.6
+Loss of Feedwater Supply from 100% Full Power,C-38,salida,P_MPa_g,2417.0,10.3
+Loss of Feedwater Supply from 100% Full Power,C-38,salida,P_MPa_g,2700.0,10.3
+Loss of Feedwater Supply from 100% Full Power,C-38,salida,T_C,0.0,313.0
+Loss of Feedwater Supply from 100% Full Power,C-38,salida,T_C,8.0,321.0
+Loss of Feedwater Supply from 100% Full Power,C-38,salida,T_C,24.0,321.0
+Loss of Feedwater Supply from 100% Full Power,C-38,salida,T_C,31.0,292.0
+Loss of Feedwater Supply from 100% Full Power,C-38,salida,T_C,58.0,260.0
+Loss of Feedwater Supply from 100% Full Power,C-38,salida,T_C,2147.0,260.0
+Loss of Feedwater Supply from 100% Full Power,C-38,salida,T_C,2227.0,313.0
+Loss of Feedwater Supply from 100% Full Power,C-38,salida,T_C,2700.0,313.0
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-15,entrada,P_MPa_g,0.0,11.3
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-15,entrada,P_MPa_g,8.0,12.4
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-15,entrada,P_MPa_g,24.0,12.4
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-15,entrada,P_MPa_g,34.0,8.5
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-15,entrada,P_MPa_g,1561.0,11.3
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-15,entrada,P_MPa_g,2147.0,11.3
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-15,entrada,P_MPa_g,2162.0,9.2
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-15,entrada,P_MPa_g,2614.0,9.2
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-15,entrada,P_MPa_g,2629.0,7.2
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-15,entrada,P_MPa_g,4661.0,7.2
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-15,entrada,P_MPa_g,4671.0,6.19
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-15,entrada,P_MPa_g,5271.0,6.19
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-15,entrada,P_MPa_g,5286.0,2.9
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-15,entrada,P_MPa_g,8286.0,2.9
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-15,entrada,P_MPa_g,8316.0,0.0
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-15,entrada,P_MPa_g,9766.0,0.0
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-15,entrada,P_MPa_g,9826.0,5.9
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-15,entrada,P_MPa_g,9836.0,7.3
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-15,entrada,P_MPa_g,12461.0,7.3
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-15,entrada,P_MPa_g,14643.0,11.3
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-15,entrada,P_MPa_g,15118.0,11.3
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-15,entrada,P_MPa_g,15298.0,11.6
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-15,entrada,P_MPa_g,15358.0,11.6
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-15,entrada,P_MPa_g,15388.0,11.3
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-15,entrada,P_MPa_g,16398.0,11.3
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-15,entrada,T_C,0.0,269.0
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-15,entrada,T_C,8.0,283.0
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-15,entrada,T_C,32.0,283.0
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-15,entrada,T_C,50.0,260.0
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-15,entrada,T_C,2147.0,260.0
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-15,entrada,T_C,2614.0,225.0
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-15,entrada,T_C,2747.0,215.0
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-15,entrada,T_C,3561.0,177.0
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-15,entrada,T_C,3611.0,170.0
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-15,entrada,T_C,4661.0,121.0
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-15,entrada,T_C,4961.0,121.0
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-15,entrada,T_C,4991.0,85.0
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-15,entrada,T_C,5291.0,100.0
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-15,entrada,T_C,5891.0,100.0
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-15,entrada,T_C,5951.0,65.0
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-15,entrada,T_C,6766.0,27.0
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-15,entrada,T_C,9826.0,27.0
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-15,entrada,T_C,12461.0,150.0
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-15,entrada,T_C,14818.0,260.0
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-15,entrada,T_C,15118.0,260.0
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-15,entrada,T_C,15198.0,269.0
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-15,entrada,T_C,16398.0,269.0
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-39,salida,P_MPa_g,0.0,10.3
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-39,salida,P_MPa_g,8.0,11.4
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-39,salida,P_MPa_g,24.0,11.4
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-39,salida,P_MPa_g,34.0,7.29
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-39,salida,P_MPa_g,1676.0,10.3
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-39,salida,P_MPa_g,2147.0,10.3
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-39,salida,P_MPa_g,2162.0,8.19
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-39,salida,P_MPa_g,2614.0,8.19
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-39,salida,P_MPa_g,2629.0,6.19
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-39,salida,P_MPa_g,5261.0,6.19
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-39,salida,P_MPa_g,5276.0,2.9
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-39,salida,P_MPa_g,8286.0,2.9
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-39,salida,P_MPa_g,8316.0,0.0
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-39,salida,P_MPa_g,9766.0,0.0
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-39,salida,P_MPa_g,9826.0,5.9
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-39,salida,P_MPa_g,12461.0,5.9
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-39,salida,P_MPa_g,14643.0,10.3
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-39,salida,P_MPa_g,15118.0,10.3
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-39,salida,P_MPa_g,15298.0,10.6
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-39,salida,P_MPa_g,15358.0,10.6
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-39,salida,P_MPa_g,15388.0,10.3
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-39,salida,P_MPa_g,16398.0,10.3
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-39,salida,T_C,0.0,313.0
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-39,salida,T_C,8.0,321.0
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-39,salida,T_C,24.0,321.0
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-39,salida,T_C,31.0,292.0
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-39,salida,T_C,58.0,260.0
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-39,salida,T_C,2147.0,260.0
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-39,salida,T_C,2614.0,225.0
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-39,salida,T_C,2747.0,215.0
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-39,salida,T_C,3561.0,177.0
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-39,salida,T_C,3611.0,170.0
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-39,salida,T_C,4661.0,121.0
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-39,salida,T_C,4961.0,121.0
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-39,salida,T_C,5261.0,150.0
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-39,salida,T_C,7661.0,38.0
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-39,salida,T_C,7961.0,38.0
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-39,salida,T_C,8021.0,27.0
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-39,salida,T_C,9766.0,27.0
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-39,salida,T_C,9826.0,27.0
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-39,salida,T_C,12461.0,150.0
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-39,salida,T_C,14818.0,260.0
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-39,salida,T_C,15118.0,260.0
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-39,salida,T_C,15198.0,313.0
+"Total Loss of Feedwater Supply from 100% FP, cooldown with PHT pumps",C-39,salida,T_C,16398.0,313.0
+Rapid Cooldown,C-16,entrada,P_MPa_g,0.0,11.3
+Rapid Cooldown,C-16,entrada,P_MPa_g,15.0,11.3
+Rapid Cooldown,C-16,entrada,P_MPa_g,20.0,4.93
+Rapid Cooldown,C-16,entrada,P_MPa_g,60.0,2.89
+Rapid Cooldown,C-16,entrada,P_MPa_g,120.0,2.39
+Rapid Cooldown,C-16,entrada,P_MPa_g,420.0,1.54
+Rapid Cooldown,C-16,entrada,P_MPa_g,900.0,1.29
+Rapid Cooldown,C-16,entrada,P_MPa_g,1500.0,1.29
+Rapid Cooldown,C-16,entrada,P_MPa_g,1510.0,0.0
+Rapid Cooldown,C-16,entrada,P_MPa_g,4847.0,0.0
+Rapid Cooldown,C-16,entrada,P_MPa_g,4907.0,5.9
+Rapid Cooldown,C-16,entrada,P_MPa_g,4917.0,7.3
+Rapid Cooldown,C-16,entrada,P_MPa_g,7543.0,7.3
+Rapid Cooldown,C-16,entrada,P_MPa_g,9725.0,11.3
+Rapid Cooldown,C-16,entrada,P_MPa_g,10200.0,11.3
+Rapid Cooldown,C-16,entrada,T_C,0.0,260.0
+Rapid Cooldown,C-16,entrada,T_C,15.0,260.0
+Rapid Cooldown,C-16,entrada,T_C,20.0,240.0
+Rapid Cooldown,C-16,entrada,T_C,60.0,205.0
+Rapid Cooldown,C-16,entrada,T_C,120.0,190.0
+Rapid Cooldown,C-16,entrada,T_C,420.0,139.0
+Rapid Cooldown,C-16,entrada,T_C,900.0,100.0
+Rapid Cooldown,C-16,entrada,T_C,1800.0,100.0
+Rapid Cooldown,C-16,entrada,T_C,1830.0,55.0
+Rapid Cooldown,C-16,entrada,T_C,2430.0,27.0
+Rapid Cooldown,C-16,entrada,T_C,4907.0,27.0
+Rapid Cooldown,C-16,entrada,T_C,7543.0,150.0
+Rapid Cooldown,C-16,entrada,T_C,9900.0,260.0
+Rapid Cooldown,C-16,entrada,T_C,10200.0,260.0
+Rapid Cooldown,C-40,salida,P_MPa_g,0.0,10.3
+Rapid Cooldown,C-40,salida,P_MPa_g,15.0,10.3
+Rapid Cooldown,C-40,salida,P_MPa_g,20.0,3.99
+Rapid Cooldown,C-40,salida,P_MPa_g,60.0,1.89
+Rapid Cooldown,C-40,salida,P_MPa_g,120.0,1.39
+Rapid Cooldown,C-40,salida,P_MPa_g,420.0,0.54
+Rapid Cooldown,C-40,salida,P_MPa_g,900.0,0.29
+Rapid Cooldown,C-40,salida,P_MPa_g,1500.0,0.29
+Rapid Cooldown,C-40,salida,P_MPa_g,1510.0,0.0
+Rapid Cooldown,C-40,salida,P_MPa_g,4847.0,0.0
+Rapid Cooldown,C-40,salida,P_MPa_g,4907.0,5.9
+Rapid Cooldown,C-40,salida,P_MPa_g,7543.0,5.9
+Rapid Cooldown,C-40,salida,P_MPa_g,9725.0,10.3
+Rapid Cooldown,C-40,salida,P_MPa_g,10200.0,10.3
+Rapid Cooldown,C-40,salida,T_C,0.0,260.0
+Rapid Cooldown,C-40,salida,T_C,15.0,260.0
+Rapid Cooldown,C-40,salida,T_C,20.0,240.0
+Rapid Cooldown,C-40,salida,T_C,60.0,205.0
+Rapid Cooldown,C-40,salida,T_C,120.0,190.0
+Rapid Cooldown,C-40,salida,T_C,420.0,140.0
+Rapid Cooldown,C-40,salida,T_C,900.0,100.0
+Rapid Cooldown,C-40,salida,T_C,1800.0,100.0
+Rapid Cooldown,C-40,salida,T_C,2100.0,130.0
+Rapid Cooldown,C-40,salida,T_C,4307.0,27.0
+Rapid Cooldown,C-40,salida,T_C,4907.0,27.0
+Rapid Cooldown,C-40,salida,T_C,7543.0,150.0
+Rapid Cooldown,C-40,salida,T_C,9900.0,260.0
+Rapid Cooldown,C-40,salida,T_C,10200.0,260.0
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-17,entrada,P_MPa_g,0.0,11.3
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-17,entrada,P_MPa_g,8.0,12.4
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-17,entrada,P_MPa_g,24.0,12.4
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-17,entrada,P_MPa_g,34.0,8.5
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-17,entrada,P_MPa_g,1561.0,11.3
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-17,entrada,P_MPa_g,2147.0,11.3
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-17,entrada,P_MPa_g,2162.0,7.9
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-17,entrada,P_MPa_g,3167.0,7.9
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-17,entrada,P_MPa_g,3182.0,5.9
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-17,entrada,P_MPa_g,4982.0,5.9
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-17,entrada,P_MPa_g,4997.0,2.9
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-17,entrada,P_MPa_g,5297.0,2.9
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-17,entrada,P_MPa_g,5312.0,0.0
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-17,entrada,P_MPa_g,8822.0,0.0
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-17,entrada,P_MPa_g,8882.0,5.9
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-17,entrada,P_MPa_g,8892.0,7.3
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-17,entrada,P_MPa_g,11518.0,7.3
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-17,entrada,P_MPa_g,13700.0,11.3
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-17,entrada,P_MPa_g,14000.0,11.3
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-17,entrada,P_MPa_g,14180.0,11.6
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-17,entrada,P_MPa_g,14240.0,11.6
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-17,entrada,P_MPa_g,14270.0,11.3
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-17,entrada,P_MPa_g,15470.0,11.3
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-17,entrada,T_C,0.0,269.0
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-17,entrada,T_C,8.0,283.0
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-17,entrada,T_C,32.0,283.0
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-17,entrada,T_C,50.0,260.0
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-17,entrada,T_C,2447.0,260.0
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-17,entrada,T_C,2477.0,95.0
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-17,entrada,T_C,2777.0,105.0
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-17,entrada,T_C,3077.0,85.0
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-17,entrada,T_C,4320.0,27.0
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-17,entrada,T_C,8882.0,27.0
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-17,entrada,T_C,11518.0,150.0
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-17,entrada,T_C,13875.0,260.0
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-17,entrada,T_C,14000.0,260.0
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-17,entrada,T_C,14080.0,269.0
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-17,entrada,T_C,15470.0,269.0
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-41,salida,P_MPa_g,0.0,10.3
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-41,salida,P_MPa_g,8.0,11.4
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-41,salida,P_MPa_g,24.0,11.4
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-41,salida,P_MPa_g,34.0,7.29
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-41,salida,P_MPa_g,1676.0,10.3
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-41,salida,P_MPa_g,2147.0,10.3
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-41,salida,P_MPa_g,2162.0,7.9
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-41,salida,P_MPa_g,3167.0,7.9
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-41,salida,P_MPa_g,3182.0,5.9
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-41,salida,P_MPa_g,4982.0,5.9
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-41,salida,P_MPa_g,4997.0,2.9
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-41,salida,P_MPa_g,5297.0,2.9
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-41,salida,P_MPa_g,5312.0,0.0
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-41,salida,P_MPa_g,8822.0,0.0
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-41,salida,P_MPa_g,8882.0,5.9
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-41,salida,P_MPa_g,11518.0,5.9
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-41,salida,P_MPa_g,13918.0,10.3
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-41,salida,P_MPa_g,14000.0,10.3
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-41,salida,P_MPa_g,14180.0,10.6
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-41,salida,P_MPa_g,14240.0,10.6
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-41,salida,P_MPa_g,14270.0,10.3
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-41,salida,P_MPa_g,15470.0,10.3
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-41,salida,T_C,0.0,313.0
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-41,salida,T_C,8.0,321.0
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-41,salida,T_C,24.0,321.0
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-41,salida,T_C,31.0,292.0
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-41,salida,T_C,58.0,260.0
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-41,salida,T_C,2447.0,260.0
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-41,salida,T_C,2627.0,279.0
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-41,salida,T_C,2807.0,279.0
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-41,salida,T_C,3167.0,225.0
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-41,salida,T_C,7174.0,38.0
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-41,salida,T_C,7474.0,38.0
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-41,salida,T_C,7534.0,27.0
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-41,salida,T_C,8882.0,27.0
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-41,salida,T_C,11518.0,150.0
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-41,salida,T_C,13875.0,260.0
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-41,salida,T_C,14000.0,260.0
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-41,salida,T_C,14080.0,313.0
+"Total Loss of Feedwater Supply from 100% FP, Cooldown with SDC Pump",C-41,salida,T_C,15470.0,313.0
+Loss of Pressure and Inventory Control – LRVs Fail Open,C-18,entrada,P_MPa_g,0.0,11.3
+Loss of Pressure and Inventory Control – LRVs Fail Open,C-18,entrada,P_MPa_g,95.0,10.5
+Loss of Pressure and Inventory Control – LRVs Fail Open,C-18,entrada,P_MPa_g,153.0,10.43
+Loss of Pressure and Inventory Control – LRVs Fail Open,C-18,entrada,P_MPa_g,375.0,8.09
+Loss of Pressure and Inventory Control – LRVs Fail Open,C-18,entrada,P_MPa_g,480.0,10.3
+Loss of Pressure and Inventory Control – LRVs Fail Open,C-18,entrada,P_MPa_g,670.0,10.44
+Loss of Pressure and Inventory Control – LRVs Fail Open,C-18,entrada,P_MPa_g,989.0,10.52
+Loss of Pressure and Inventory Control – LRVs Fail Open,C-18,entrada,P_MPa_g,1018.0,10.47
+Loss of Pressure and Inventory Control – LRVs Fail Open,C-18,entrada,P_MPa_g,1180.0,10.7
+Loss of Pressure and Inventory Control – LRVs Fail Open,C-18,entrada,P_MPa_g,1340.0,10.82
+Loss of Pressure and Inventory Control – LRVs Fail Open,C-18,entrada,P_MPa_g,1500.0,10.88
+Loss of Pressure and Inventory Control – LRVs Fail Open,C-18,entrada,P_MPa_g,1743.0,11.3
+Loss of Pressure and Inventory Control – LRVs Fail Open,C-18,entrada,P_MPa_g,2043.0,11.3
+Loss of Pressure and Inventory Control – LRVs Fail Open,C-18,entrada,P_MPa_g,2223.0,11.6
+Loss of Pressure and Inventory Control – LRVs Fail Open,C-18,entrada,P_MPa_g,2283.0,11.6
+Loss of Pressure and Inventory Control – LRVs Fail Open,C-18,entrada,P_MPa_g,2313.0,11.3
+Loss of Pressure and Inventory Control – LRVs Fail Open,C-18,entrada,P_MPa_g,3000.0,11.3
+Loss of Pressure and Inventory Control – LRVs Fail Open,C-18,entrada,T_C,0.0,269.0
+Loss of Pressure and Inventory Control – LRVs Fail Open,C-18,entrada,T_C,595.0,264.0
+Loss of Pressure and Inventory Control – LRVs Fail Open,C-18,entrada,T_C,690.0,264.0
+Loss of Pressure and Inventory Control – LRVs Fail Open,C-18,entrada,T_C,990.0,261.0
+Loss of Pressure and Inventory Control – LRVs Fail Open,C-18,entrada,T_C,1033.0,258.0
+Loss of Pressure and Inventory Control – LRVs Fail Open,C-18,entrada,T_C,1098.0,262.0
+Loss of Pressure and Inventory Control – LRVs Fail Open,C-18,entrada,T_C,1500.0,261.0
+Loss of Pressure and Inventory Control – LRVs Fail Open,C-18,entrada,T_C,2043.0,261.0
+Loss of Pressure and Inventory Control – LRVs Fail Open,C-18,entrada,T_C,2117.0,269.0
+Loss of Pressure and Inventory Control – LRVs Fail Open,C-18,entrada,T_C,3000.0,269.0
+Loss of Pressure and Inventory Control – LRVs Fail Open,C-42,salida,P_MPa_g,0.0,10.3
+Loss of Pressure and Inventory Control – LRVs Fail Open,C-42,salida,P_MPa_g,76.0,9.08
+Loss of Pressure and Inventory Control – LRVs Fail Open,C-42,salida,P_MPa_g,160.0,9.0
+Loss of Pressure and Inventory Control – LRVs Fail Open,C-42,salida,P_MPa_g,375.0,6.7
+Loss of Pressure and Inventory Control – LRVs Fail Open,C-42,salida,P_MPa_g,480.0,8.9
+Loss of Pressure and Inventory Control – LRVs Fail Open,C-42,salida,P_MPa_g,670.0,9.06
+Loss of Pressure and Inventory Control – LRVs Fail Open,C-42,salida,P_MPa_g,989.0,9.13
+Loss of Pressure and Inventory Control – LRVs Fail Open,C-42,salida,P_MPa_g,1016.0,9.07
+Loss of Pressure and Inventory Control – LRVs Fail Open,C-42,salida,P_MPa_g,1121.0,9.25
+Loss of Pressure and Inventory Control – LRVs Fail Open,C-42,salida,P_MPa_g,1327.0,9.43
+Loss of Pressure and Inventory Control – LRVs Fail Open,C-42,salida,P_MPa_g,1500.0,9.49
+Loss of Pressure and Inventory Control – LRVs Fail Open,C-42,salida,P_MPa_g,1716.0,10.3
+Loss of Pressure and Inventory Control – LRVs Fail Open,C-42,salida,P_MPa_g,2043.0,10.3
+Loss of Pressure and Inventory Control – LRVs Fail Open,C-42,salida,P_MPa_g,2223.0,10.6
+Loss of Pressure and Inventory Control – LRVs Fail Open,C-42,salida,P_MPa_g,2283.0,10.6
+Loss of Pressure and Inventory Control – LRVs Fail Open,C-42,salida,P_MPa_g,2313.0,10.3
+Loss of Pressure and Inventory Control – LRVs Fail Open,C-42,salida,P_MPa_g,3000.0,10.3
+Loss of Pressure and Inventory Control – LRVs Fail Open,C-42,salida,T_C,0.0,313.0
+Loss of Pressure and Inventory Control – LRVs Fail Open,C-42,salida,T_C,65.0,304.0
+Loss of Pressure and Inventory Control – LRVs Fail Open,C-42,salida,T_C,400.0,300.0
+Loss of Pressure and Inventory Control – LRVs Fail Open,C-42,salida,T_C,995.0,270.0
+Loss of Pressure and Inventory Control – LRVs Fail Open,C-42,salida,T_C,1050.0,265.0
+Loss of Pressure and Inventory Control – LRVs Fail Open,C-42,salida,T_C,1090.0,268.0
+Loss of Pressure and Inventory Control – LRVs Fail Open,C-42,salida,T_C,1500.0,264.0
+Loss of Pressure and Inventory Control – LRVs Fail Open,C-42,salida,T_C,2043.0,264.0
+Loss of Pressure and Inventory Control – LRVs Fail Open,C-42,salida,T_C,2117.0,313.0
+Loss of Pressure and Inventory Control – LRVs Fail Open,C-42,salida,T_C,3000.0,313.0
+Fuelling Machine (F/M) D2O System Failure,C-20,entrada,P_MPa_g,0.0,11.3
+Fuelling Machine (F/M) D2O System Failure,C-20,entrada,P_MPa_g,0.2,11.0
+Fuelling Machine (F/M) D2O System Failure,C-20,entrada,P_MPa_g,4.2,11.2
+Fuelling Machine (F/M) D2O System Failure,C-20,entrada,P_MPa_g,7.2,11.0
+Fuelling Machine (F/M) D2O System Failure,C-20,entrada,P_MPa_g,12.2,11.0
+Fuelling Machine (F/M) D2O System Failure,C-20,entrada,P_MPa_g,36.0,5.9
+Fuelling Machine (F/M) D2O System Failure,C-20,entrada,P_MPa_g,2243.0,5.9
+Fuelling Machine (F/M) D2O System Failure,C-20,entrada,P_MPa_g,2253.0,5.19
+Fuelling Machine (F/M) D2O System Failure,C-20,entrada,P_MPa_g,3347.0,5.19
+Fuelling Machine (F/M) D2O System Failure,C-20,entrada,P_MPa_g,3362.0,2.9
+Fuelling Machine (F/M) D2O System Failure,C-20,entrada,P_MPa_g,4433.0,2.9
+Fuelling Machine (F/M) D2O System Failure,C-20,entrada,P_MPa_g,4463.0,0.0
+Fuelling Machine (F/M) D2O System Failure,C-20,entrada,P_MPa_g,7000.0,0.0
+Fuelling Machine (F/M) D2O System Failure,C-20,entrada,P_MPa_g,7060.0,5.9
+Fuelling Machine (F/M) D2O System Failure,C-20,entrada,P_MPa_g,7070.0,7.3
+Fuelling Machine (F/M) D2O System Failure,C-20,entrada,P_MPa_g,9696.0,7.3
+Fuelling Machine (F/M) D2O System Failure,C-20,entrada,P_MPa_g,11878.0,11.3
+Fuelling Machine (F/M) D2O System Failure,C-20,entrada,P_MPa_g,12653.0,11.3
+Fuelling Machine (F/M) D2O System Failure,C-20,entrada,P_MPa_g,12833.0,11.6
+Fuelling Machine (F/M) D2O System Failure,C-20,entrada,P_MPa_g,12893.0,11.6
+Fuelling Machine (F/M) D2O System Failure,C-20,entrada,P_MPa_g,12923.0,11.3
+Fuelling Machine (F/M) D2O System Failure,C-20,entrada,P_MPa_g,14000.0,11.3
+Fuelling Machine (F/M) D2O System Failure,C-20,entrada,T_C,0.0,269.0
+Fuelling Machine (F/M) D2O System Failure,C-20,entrada,T_C,4.0,271.0
+Fuelling Machine (F/M) D2O System Failure,C-20,entrada,T_C,6.0,271.0
+Fuelling Machine (F/M) D2O System Failure,C-20,entrada,T_C,16.0,272.0
+Fuelling Machine (F/M) D2O System Failure,C-20,entrada,T_C,21.0,265.0
+Fuelling Machine (F/M) D2O System Failure,C-20,entrada,T_C,36.0,253.0
+Fuelling Machine (F/M) D2O System Failure,C-20,entrada,T_C,2243.0,150.0
+Fuelling Machine (F/M) D2O System Failure,C-20,entrada,T_C,2543.0,150.0
+Fuelling Machine (F/M) D2O System Failure,C-20,entrada,T_C,2573.0,90.0
+Fuelling Machine (F/M) D2O System Failure,C-20,entrada,T_C,3173.0,100.0
+Fuelling Machine (F/M) D2O System Failure,C-20,entrada,T_C,3473.0,100.0
+Fuelling Machine (F/M) D2O System Failure,C-20,entrada,T_C,3533.0,70.0
+Fuelling Machine (F/M) D2O System Failure,C-20,entrada,T_C,4433.0,65.0
+Fuelling Machine (F/M) D2O System Failure,C-20,entrada,T_C,4493.0,55.0
+Fuelling Machine (F/M) D2O System Failure,C-20,entrada,T_C,5093.0,27.0
+Fuelling Machine (F/M) D2O System Failure,C-20,entrada,T_C,7060.0,27.0
+Fuelling Machine (F/M) D2O System Failure,C-20,entrada,T_C,9696.0,150.0
+Fuelling Machine (F/M) D2O System Failure,C-20,entrada,T_C,12053.0,260.0
+Fuelling Machine (F/M) D2O System Failure,C-20,entrada,T_C,12653.0,260.0
+Fuelling Machine (F/M) D2O System Failure,C-20,entrada,T_C,12733.0,269.0
+Fuelling Machine (F/M) D2O System Failure,C-20,entrada,T_C,14000.0,269.0
+Fuelling Machine (F/M) D2O System Failure,C-44,salida,P_MPa_g,0.0,10.3
+Fuelling Machine (F/M) D2O System Failure,C-44,salida,P_MPa_g,2.0,10.55
+Fuelling Machine (F/M) D2O System Failure,C-44,salida,P_MPa_g,5.0,10.55
+Fuelling Machine (F/M) D2O System Failure,C-44,salida,P_MPa_g,10.0,9.79
+Fuelling Machine (F/M) D2O System Failure,C-44,salida,P_MPa_g,15.0,7.19
+Fuelling Machine (F/M) D2O System Failure,C-44,salida,P_MPa_g,35.0,5.19
+Fuelling Machine (F/M) D2O System Failure,C-44,salida,P_MPa_g,2387.0,5.19
+Fuelling Machine (F/M) D2O System Failure,C-44,salida,P_MPa_g,2397.0,4.9
+Fuelling Machine (F/M) D2O System Failure,C-44,salida,P_MPa_g,3347.0,4.9
+Fuelling Machine (F/M) D2O System Failure,C-44,salida,P_MPa_g,3362.0,2.9
+Fuelling Machine (F/M) D2O System Failure,C-44,salida,P_MPa_g,4433.0,2.9
+Fuelling Machine (F/M) D2O System Failure,C-44,salida,P_MPa_g,4463.0,0.0
+Fuelling Machine (F/M) D2O System Failure,C-44,salida,P_MPa_g,7000.0,0.0
+Fuelling Machine (F/M) D2O System Failure,C-44,salida,P_MPa_g,7060.0,5.9
+Fuelling Machine (F/M) D2O System Failure,C-44,salida,P_MPa_g,9696.0,5.9
+Fuelling Machine (F/M) D2O System Failure,C-44,salida,P_MPa_g,12096.0,10.3
+Fuelling Machine (F/M) D2O System Failure,C-44,salida,P_MPa_g,12653.0,10.3
+Fuelling Machine (F/M) D2O System Failure,C-44,salida,P_MPa_g,12833.0,10.6
+Fuelling Machine (F/M) D2O System Failure,C-44,salida,P_MPa_g,12893.0,10.6
+Fuelling Machine (F/M) D2O System Failure,C-44,salida,P_MPa_g,12923.0,10.3
+Fuelling Machine (F/M) D2O System Failure,C-44,salida,P_MPa_g,14000.0,10.3
+Fuelling Machine (F/M) D2O System Failure,C-44,salida,T_C,0.0,313.0
+Fuelling Machine (F/M) D2O System Failure,C-44,salida,T_C,3.0,315.0
+Fuelling Machine (F/M) D2O System Failure,C-44,salida,T_C,8.0,301.0
+Fuelling Machine (F/M) D2O System Failure,C-44,salida,T_C,10.0,301.0
+Fuelling Machine (F/M) D2O System Failure,C-44,salida,T_C,15.0,279.0
+Fuelling Machine (F/M) D2O System Failure,C-44,salida,T_C,30.0,260.0
+Fuelling Machine (F/M) D2O System Failure,C-44,salida,T_C,2387.0,150.0
+Fuelling Machine (F/M) D2O System Failure,C-44,salida,T_C,2687.0,150.0
+Fuelling Machine (F/M) D2O System Failure,C-44,salida,T_C,2867.0,177.0
+Fuelling Machine (F/M) D2O System Failure,C-44,salida,T_C,3047.0,177.0
+Fuelling Machine (F/M) D2O System Failure,C-44,salida,T_C,3347.0,150.0
+Fuelling Machine (F/M) D2O System Failure,C-44,salida,T_C,5747.0,38.0
+Fuelling Machine (F/M) D2O System Failure,C-44,salida,T_C,5807.0,27.0
+Fuelling Machine (F/M) D2O System Failure,C-44,salida,T_C,7060.0,27.0
+Fuelling Machine (F/M) D2O System Failure,C-44,salida,T_C,9696.0,150.0
+Fuelling Machine (F/M) D2O System Failure,C-44,salida,T_C,12053.0,260.0
+Fuelling Machine (F/M) D2O System Failure,C-44,salida,T_C,12653.0,260.0
+Fuelling Machine (F/M) D2O System Failure,C-44,salida,T_C,12733.0,313.0
+Fuelling Machine (F/M) D2O System Failure,C-44,salida,T_C,14000.0,313.0
